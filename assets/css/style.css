@@ -135,6 +135,13 @@ body.dark #moon { display: none; }
   font-size: 12.5px;
   line-height: 1.5;
   color: var(--secondary);
+  transition: color 0.15s ease;
+}
+
+.profile .email:hover {
+  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .social-icons {
@@ -188,26 +195,6 @@ body.dark #moon { display: none; }
 .prose a:hover { box-shadow: 0 2px 0 var(--primary); }
 
 .prose strong { color: var(--primary); font-weight: 600; }
-
-/* research interest list */
-.interests { list-style: none; margin: 0; padding: 0; }
-
-.interests li {
-  position: relative;
-  padding-left: 20px;
-  margin-bottom: 4px;
-}
-
-.interests li::before {
-  content: "";
-  position: absolute;
-  left: 4px;
-  top: 0.68em;
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--secondary);
-}
 
 /* ---------- Publications ---------------------------------------------- */
 
