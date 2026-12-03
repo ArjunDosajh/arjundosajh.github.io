@@ -17,7 +17,7 @@ assets/Arjun_Dosajh_CV.pdf
 ## Common edits
 
 - **Profile photo:** replace `assets/img/interlaken.jpg` (square, ~480px) or change the avatar `src`.
-- **Timeline:** copy an `<li>` in the `#timeline` list (newest first). Add `class="current"` for
+- **Timeline:** copy an `<li>` in the `#timeline` list (shown in the order written). Add `class="current"` for
   ongoing positions to get a filled dot.
 - **Publications:** copy an `<article class="pub">` block and point the thumbnail `<img>` at a
   figure in `assets/img/` (~640px wide). Diagrams are letterboxed on white; add `cover` to the
