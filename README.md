@@ -9,19 +9,19 @@ It's a plain static site with no build step. Edit the HTML and push.
 index.html               all page content (about, research interests, publications, timeline)
 assets/css/style.css     styles; colours for both themes are CSS variables at the top
 assets/js/main.js        light/dark theme toggle
-assets/img/              avatar placeholder and favicon
+assets/img/              profile photo, publication thumbnails and favicon
 assets/Arjun_Dosajh_CV.pdf
 .nojekyll                tells GitHub Pages to serve files as-is
 ```
 
 ## Common edits
 
-- **Profile photo:** add `assets/img/profile.jpg` and change the avatar `src` in `index.html`.
+- **Profile photo:** replace `assets/img/interlaken.jpg` (square, ~480px) or change the avatar `src`.
 - **Timeline:** copy an `<li>` in the `#timeline` list (newest first). Add `class="current"` for
   ongoing positions to get a filled dot.
-- **Publications:** copy an `<article class="card pub">` block. The thumbnail is an inline SVG,
-  which you can replace with `<img src="assets/img/...">`.
-- **Google Scholar / LinkedIn:** uncomment the icons in the sidebar and fill in the URLs.
+- **Publications:** copy an `<article class="pub">` block and point the thumbnail `<img>` at a
+  figure in `assets/img/` (~640px wide). Diagrams are letterboxed on white; add `cover` to the
+  `pub-thumb` class for photos and heatmaps that should fill the frame.
 - **CV:** replace `assets/Arjun_Dosajh_CV.pdf`.
 
 ## Preview locally
