@@ -6,9 +6,9 @@ Personal research website of Arjun Dosajh, served with GitHub Pages at
 It's a plain static site with no build step. Edit the HTML and push.
 
 ```
-index.html               all page content (about, news, publications, experience, ...)
+index.html               all page content (about, research interests, publications, timeline)
 assets/css/style.css     styles; colours for both themes are CSS variables at the top
-assets/js/main.js        theme toggle, go-to-top button, active-menu highlighting
+assets/js/main.js        light/dark theme toggle
 assets/img/              avatar placeholder and favicon
 assets/Arjun_Dosajh_CV.pdf
 .nojekyll                tells GitHub Pages to serve files as-is
@@ -17,7 +17,8 @@ assets/Arjun_Dosajh_CV.pdf
 ## Common edits
 
 - **Profile photo:** add `assets/img/profile.jpg` and change the avatar `src` in `index.html`.
-- **News:** add a new `<li>` at the top of the `#news` list.
+- **Timeline:** copy an `<li>` in the `#timeline` list (newest first). Add `class="current"` for
+  ongoing positions to get a filled dot.
 - **Publications:** copy an `<article class="card pub">` block. The thumbnail is an inline SVG,
   which you can replace with `<img src="assets/img/...">`.
 - **Google Scholar / LinkedIn:** uncomment the icons in the sidebar and fill in the URLs.

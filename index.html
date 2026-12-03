@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Arjun Dosajh</title>
-  <meta name="description" content="Arjun Dosajh — researcher in machine learning for the natural sciences at IIIT Hyderabad. Drug discovery, protein–ligand interactions, and representation learning for biological data.">
+  <meta name="description" content="Arjun Dosajh — machine learning for the natural sciences at IIIT Hyderabad: drug discovery, protein–ligand interactions, and representation learning for biological data.">
   <meta name="author" content="Arjun Dosajh">
   <meta name="theme-color" content="#1d1e20">
   <link rel="canonical" href="https://arjundosajh.github.io/">
@@ -18,42 +18,27 @@
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
-<body class="dark" id="top">
+<body class="dark">
   <!-- Apply the visitor's saved theme before first paint (dark is the default). -->
   <script>if (localStorage.getItem("pref-theme") === "light") document.body.classList.remove("dark");</script>
 
-  <!-- ================= Top navigation ================= -->
-  <header class="header">
-    <nav class="nav" aria-label="Main">
-      <div class="logo">
-        <a href="./" accesskey="h" title="Arjun Dosajh (Alt + H)">Arjun Dosajh</a>
-        <button id="theme-toggle" accesskey="t" title="Toggle theme (Alt + T)" aria-label="Toggle light and dark theme">
-          <svg id="moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-          <svg id="sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-        </button>
-      </div>
-      <ul id="menu">
-        <li><a href="#about"><span>About</span></a></li>
-        <li><a href="#news"><span>News</span></a></li>
-        <li><a href="#publications"><span>Publications</span></a></li>
-        <li><a href="#experience"><span>Experience</span></a></li>
-        <li><a href="assets/Arjun_Dosajh_CV.pdf" target="_blank" rel="noopener"><span>CV</span></a></li>
-      </ul>
-    </nav>
-  </header>
+  <button id="theme-toggle" title="Toggle theme" aria-label="Toggle light and dark theme">
+    <svg id="moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    <svg id="sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+  </button>
 
   <div class="layout">
 
     <!-- ================= Sidebar ================= -->
     <aside class="profile" aria-label="Profile">
       <!-- To use a photo: add assets/img/profile.jpg and change src below. -->
-      <img class="avatar" src="assets/img/avatar.svg" alt="Arjun Dosajh" width="168" height="168">
+      <img class="avatar" src="assets/img/avatar.svg" alt="Arjun Dosajh" width="150" height="150">
 
       <h1>Arjun Dosajh</h1>
       <p class="role">B.Tech + MS Student</p>
       <p class="affiliation">Computational Natural Sciences<br>IIIT Hyderabad</p>
 
-      <span class="email">arjun.dosajh (at) research.iiit.ac.in</span>
+      <span class="email">arjun.dosajh (at)<br>research.iiit.ac.in</span>
 
       <div class="social-icons">
         <a href="mailto:arjun.dosajh@research.iiit.ac.in" title="Email" aria-label="Email">
@@ -61,6 +46,9 @@
         </a>
         <a href="https://github.com/arjundosajh" target="_blank" rel="noopener me" title="GitHub" aria-label="GitHub">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        </a>
+        <a href="assets/Arjun_Dosajh_CV.pdf" target="_blank" rel="noopener" title="CV" aria-label="CV">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
         </a>
         <!-- Uncomment and fill in when ready:
         <a href="https://scholar.google.com/citations?user=YOUR_ID" target="_blank" rel="noopener me" title="Google Scholar" aria-label="Google Scholar">
@@ -71,8 +59,6 @@
         </a>
         -->
       </div>
-
-      <a class="cv-button" href="assets/Arjun_Dosajh_CV.pdf" target="_blank" rel="noopener">Download CV</a>
     </aside>
 
     <!-- ================= Main content ================= -->
@@ -82,18 +68,11 @@
       <section id="about" class="prose">
         <h2>About Me</h2>
         <p>
-          I'm a dual-degree student at <a href="https://www.iiit.ac.in/" target="_blank" rel="noopener">IIIT Hyderabad</a>,
-          pursuing a B.Tech in Computer Science and an MS in Computational Natural Sciences.
-          At the Centre for Computational Natural Sciences I work with
-          <strong>Prof. U. Deva Priyakumar</strong> on data-driven drug discovery, and my MS thesis asks whether
-          deep learning models for drug discovery actually learn protein–ligand interactions.
-        </p>
-        <p>
-          Most recently I was a research intern in the Laboratory of Integrative Systems Physiology at
-          <a href="https://www.epfl.ch/" target="_blank" rel="noopener">EPFL</a> with <strong>Prof. Johan Auwerx</strong>,
-          where I led the deep learning analysis of lifelong home-cage activity recordings for the
-          Healthspan Diversity Project. Before that, I was a machine learning intern at
-          <a href="https://www.enterpret.com/" target="_blank" rel="noopener">Enterpret</a>.
+          I'm a dual-degree student (B.Tech in Computer Science + MS in Computational Natural Sciences) at
+          <a href="https://www.iiit.ac.in/" target="_blank" rel="noopener">IIIT Hyderabad</a>, where I work with
+          <strong>Prof. U. Deva Priyakumar</strong> on data-driven drug discovery. Most recently I was a research intern
+          with <strong>Prof. Johan Auwerx</strong> at <a href="https://www.epfl.ch/" target="_blank" rel="noopener">EPFL</a>,
+          where I led the deep learning analysis for the Healthspan Diversity Project.
         </p>
       </section>
 
@@ -101,29 +80,13 @@
       <section id="research" class="prose">
         <h2>Research Interests</h2>
         <p>
-          I'm interested in <strong>machine learning for the natural sciences</strong>. I care especially about
-          whether our models capture the underlying science or only exploit shortcuts in the benchmarks we use to
-          evaluate them. Topics I'm currently working on or have worked on:
+          I work on <strong>machine learning for the natural sciences</strong>, and I care especially about whether
+          our models learn the underlying science or only exploit benchmark shortcuts. Currently I'm working on:
         </p>
         <ul class="interests">
-          <li><strong>Protein–ligand interactions:</strong> probing co-folding models (e.g. Boltz-2) with input-ablation and mutation-sensitivity experiments to test whether binding-affinity predictions reflect target specificity.</li>
-          <li><strong>Spectra to structure:</strong> predicting glycan structures from multi-dimensional NMR spectra with vision-transformer encoders and conditional generative models.</li>
-          <li><strong>Representation learning for biological time series:</strong> self-supervised and foundation models for lifelong behavioural recordings, applied to ageing and genetic variation.</li>
-          <li><strong>Understanding where knowledge lives in LLMs:</strong> layer-wise analysis and unlearning of memorised factual information.</li>
-        </ul>
-      </section>
-
-      <!-- News -->
-      <section id="news">
-        <h2>News</h2>
-        <ul class="news">
-          <li><time>Jul 2026</time><span>Wrapped up my research internship at LISP, EPFL.</span></li>
-          <li><time>Nov 2025</time><span>Started a research internship with <strong>Prof. Johan Auwerx</strong> at LISP, EPFL (Lausanne), working on the Healthspan Diversity Project.</span></li>
-          <li><time>2025</time><span>Our system for SemEval-2025 Task 4 (LLM unlearning) ranked <strong>4th</strong> on the leaderboard; paper published in the SemEval-2025 proceedings.</span></li>
-          <li><time>May 2025</time><span>Joined Enterpret (Bengaluru) as a Machine Learning Intern.</span></li>
-          <li><time>2025</time><span>Our review on modern ML methods for protein property prediction was published in <em>Current Opinion in Structural Biology</em>.</span></li>
-          <li><time>2024</time><span>Co-instructed a hands-on workshop on deep learning in drug discovery at IIT Bombay (MWQC 2024).</span></li>
-          <li><time>Aug 2023</time><span>Joined the Centre for Computational Natural Sciences, IIIT Hyderabad, to work with <strong>Prof. U. Deva Priyakumar</strong>.</span></li>
+          <li><strong>Protein–ligand interactions</strong>: probing whether co-folding models (e.g. Boltz-2) predict binding with real target specificity (MS thesis)</li>
+          <li><strong>Spectra to structure</strong>: generating glycan structures from multi-dimensional NMR spectra</li>
+          <li><strong>Biological time series</strong>: representation learning for lifelong behavioural recordings and ageing</li>
         </ul>
       </section>
 
@@ -131,7 +94,7 @@
       <section id="publications">
         <h2>Publications</h2>
 
-        <article class="card pub">
+        <article class="pub">
           <div class="pub-thumb" aria-hidden="true">
             <svg viewBox="0 0 160 110" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
               <path d="M10 70 C22 70 22 35 34 35 S46 78 58 78 70 30 82 30 94 74 106 74 118 40 130 40 142 66 150 66" opacity=".9"/>
@@ -148,17 +111,10 @@
             <div class="pub-title">The Healthspan Diversity Project: a lifelong behavioral atlas of ageing across 82 inbred mouse strains</div>
             <div class="pub-authors">Co-author, with the Auwerx (LISP) and Mathis groups, EPFL</div>
             <div class="pub-venue">In preparation</div>
-            <p class="pub-desc">
-              Developed and benchmarked the self-supervised and foundation-model representations of home-cage activity
-              that underpin the paper's age and strain prediction results.
-            </p>
-            <div class="links">
-              <span class="btn disabled">Coming soon</span>
-            </div>
           </div>
         </article>
 
-        <article class="card pub">
+        <article class="pub">
           <div class="pub-thumb" aria-hidden="true">
             <svg viewBox="0 0 160 110" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">
               <rect x="40" y="14" width="80" height="12" rx="3" opacity=".8"/>
@@ -166,8 +122,6 @@
               <rect x="40" y="50" width="80" height="12" rx="3" stroke-dasharray="4 3" opacity=".9"/>
               <rect x="40" y="68" width="80" height="12" rx="3" opacity=".8"/>
               <path d="M126 50l10 12M136 50l-10 12" stroke-linecap="round" opacity=".9"/>
-              <path d="M30 20v62" stroke-linecap="round" opacity=".35"/>
-              <path d="M26 78l4 6 4-6" stroke-linecap="round" opacity=".35"/>
             </svg>
             <span class="badge">SemEval '25</span>
           </div>
@@ -178,20 +132,16 @@
             </div>
             <div class="pub-authors"><span class="me">Arjun Dosajh</span>, Mihika Sanghi</div>
             <div class="pub-venue">
-              Proc. 19th International Workshop on Semantic Evaluation (SemEval-2025), ACL, pp. 1616–1622
+              Proc. 19th International Workshop on Semantic Evaluation (SemEval), ACL, 2025
               <span class="highlight">Ranked 4th</span>
             </div>
-            <p class="pub-desc">
-              Applied Adaptive Representation Misdirection Unlearning to remove memorised factual information
-              (e.g. PII) from LLMs, analysing how that information is distributed across decoder layers.
-            </p>
             <div class="links">
               <a class="btn" href="https://scholar.google.com/scholar?q=%22Mr.+Snuffleupagus+at+SemEval-2025+Task+4%22" target="_blank" rel="noopener">Paper</a>
             </div>
           </div>
         </article>
 
-        <article class="card pub">
+        <article class="pub">
           <div class="pub-thumb" aria-hidden="true">
             <svg viewBox="0 0 160 110" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
               <path d="M18 55 C28 25 38 25 48 55 S68 85 78 55 98 25 108 55 128 85 142 55" opacity=".9"/>
@@ -208,11 +158,7 @@
               <a href="https://scholar.google.com/scholar?q=%22Modern+Machine+Learning+Methods+for+Protein+Property+Prediction%22" target="_blank" rel="noopener">Modern Machine Learning Methods for Protein Property Prediction</a>
             </div>
             <div class="pub-authors"><span class="me">Arjun Dosajh</span>, Prakul Agrawal, Prathit Chatterjee, U. Deva Priyakumar</div>
-            <div class="pub-venue">Current Opinion in Structural Biology, 90:102990, 2025</div>
-            <p class="pub-desc">
-              A review of deep learning approaches for protein property prediction and generation, covering
-              protein language models and diffusion-based generative models.
-            </p>
+            <div class="pub-venue">Current Opinion in Structural Biology, 2025</div>
             <div class="links">
               <a class="btn" href="https://scholar.google.com/scholar?q=%22Modern+Machine+Learning+Methods+for+Protein+Property+Prediction%22" target="_blank" rel="noopener">Paper</a>
             </div>
@@ -220,85 +166,31 @@
         </article>
       </section>
 
-      <!-- Experience -->
-      <section id="experience">
-        <h2>Research Experience</h2>
-
-        <article class="card">
-          <div class="entry-head">
-            <h3>Centre for Computational Natural Sciences, IIIT Hyderabad</h3>
-            <span class="dates">Aug 2023 – Present</span>
-          </div>
-          <p class="entry-sub"><em>Undergraduate Researcher, Data-Driven Drug Discovery</em> · Advisor: Prof. U. Deva Priyakumar · Hyderabad, India</p>
-          <ul class="entry-points">
-            <li>Testing whether deep learning models for drug discovery genuinely learn protein–ligand interactions or exploit benchmark shortcuts, using controlled input-ablation and mutation-sensitivity experiments on co-folding models (Boltz-2).</li>
-            <li>Building an end-to-end glycan structure prediction system: an attention-based ensemble of vision transformers extracts features from multi-dimensional NMR spectra, and those embeddings condition a generative model for automated glycan structure generation.</li>
-          </ul>
-          <div class="tags"><span>Co-folding models</span><span>Drug discovery</span><span>NMR</span><span>Generative models</span></div>
-        </article>
-
-        <article class="card">
-          <div class="entry-head">
-            <h3>Laboratory of Integrative Systems Physiology (LISP), EPFL</h3>
+      <!-- Timeline (newest first). To add an entry, copy one <li> block. -->
+      <section id="timeline">
+        <h2>Timeline</h2>
+        <ol class="timeline">
+          <li>
             <span class="dates">Nov 2025 – Jul 2026</span>
-          </div>
-          <p class="entry-sub"><em>Research Intern</em> · Advisor: Prof. Johan Auwerx · Lausanne, Switzerland</p>
-          <ul class="entry-points">
-            <li>Led the deep learning analysis of lifelong home-cage activity recordings from the Healthspan Diversity Panel: 82 mouse strains, more than 650 mice and more than 320 cumulative years of recording.</li>
-            <li>Benchmarked self-supervised models (hBehaveMAE, Mantis, MOMENT) against engineered-feature (MiniRocket, PCA) and gradient-boosted (XGBoost, LightGBM) baselines.</li>
-            <li>Reached ~3-month MAE on age prediction and ~68% strain-classification accuracy from a single day of activity, and found that fixed convolutional-kernel features outperform self-supervised deep models on these tasks.</li>
-          </ul>
-          <div class="tags"><span>Ageing</span><span>Time series</span><span>Self-supervised learning</span><span>Benchmarking</span></div>
-        </article>
-
-        <article class="card">
-          <div class="entry-head">
-            <h3>Enterpret</h3>
+            <div class="org">LISP, EPFL <span class="place">· Lausanne, Switzerland</span></div>
+            <div class="what">Research Intern with Prof. Johan Auwerx. Self-supervised models of lifelong mouse activity to predict age and strain.</div>
+          </li>
+          <li>
             <span class="dates">May 2025 – Jul 2025</span>
-          </div>
-          <p class="entry-sub"><em>Machine Learning Intern</em> · Bengaluru, India</p>
-          <ul class="entry-points">
-            <li>Built frameworks to cluster customer feedback automatically into hierarchical taxonomies.</li>
-            <li>Implemented semantic caching and hybrid dense + sparse (BM25, TF-IDF) retrieval for LLM pipelines.</li>
-          </ul>
-          <div class="tags"><span>LLMs</span><span>Retrieval</span><span>Clustering</span></div>
-        </article>
+            <div class="org">Enterpret <span class="place">· Bengaluru, India</span></div>
+            <div class="what">Machine Learning Intern. Feedback clustering, semantic caching and hybrid retrieval for LLM pipelines.</div>
+          </li>
+          <li class="current">
+            <span class="dates">Aug 2023 – Present</span>
+            <div class="org">CCNSB, IIIT Hyderabad <span class="place">· Hyderabad, India</span></div>
+            <div class="what">Undergraduate Researcher with Prof. U. Deva Priyakumar. Co-folding models, protein–ligand interactions and NMR-to-glycan structure generation.</div>
+          </li>
+        </ol>
       </section>
 
-      <!-- Education -->
-      <section id="education">
-        <h2>Education</h2>
-        <article class="card">
-          <div class="entry-head">
-            <h3>International Institute of Information Technology Hyderabad</h3>
-            <span class="dates">2021 – 2027 (expected)</span>
-          </div>
-          <p class="entry-sub"><em>B.Tech in Computer Science &amp; MS in Computational Natural Sciences</em> · Hyderabad, India</p>
-          <ul class="entry-points">
-            <li><strong>MS thesis</strong> (in progress): <em>Do deep learning models for drug discovery learn protein–ligand interactions? Probing co-folding models for target specificity.</em> Advisor: Prof. U. Deva Priyakumar.</li>
-            <li>Relevant coursework: Machine Learning in Natural Sciences, Bioinformatics, Systems Biology, Statistical Methods in AI, Advanced NLP, Information Retrieval &amp; Extraction.</li>
-          </ul>
-        </article>
-      </section>
-
-      <!-- Teaching -->
-      <section id="teaching" class="prose">
-        <h2>Teaching &amp; Outreach</h2>
-        <ul class="interests">
-          <li><strong>Co-instructor</strong>, hands-on workshop on <em>Deep Learning in Drug Discovery</em>, MWQC 2024, IIT Bombay.</li>
-        </ul>
-      </section>
-
+      <footer class="footer">&copy; <span id="year">2026</span> Arjun Dosajh</footer>
     </main>
   </div>
-
-  <footer class="footer">
-    <span>&copy; <span id="year">2026</span> Arjun Dosajh</span>
-  </footer>
-
-  <a href="#top" class="top-link" id="top-link" aria-label="Go to top" title="Go to top (Alt + G)" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor" aria-hidden="true"><path d="M12 6H0l6-6z"/></svg>
-  </a>
 
   <script src="assets/js/main.js"></script>
 </body>
