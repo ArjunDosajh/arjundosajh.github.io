@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Placeholder avatar. Replace with assets/img/profile.jpg and update index.html. -->
+  <rect width="200" height="200" fill="#2e2e33"/>
+  <text x="100" y="100" dy="0.35em" text-anchor="middle"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+        font-size="72" font-weight="600" fill="#dadadb" letter-spacing="2">AD</text>
+</svg>
